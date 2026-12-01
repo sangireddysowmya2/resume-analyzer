@@ -24,16 +24,10 @@ A beginner-friendly web app built with **Python** and **Streamlit** that compare
 - `.streamlit/config.toml`: light theme and colours
 
 ## Deployment
-This app was built and deployed using only a phone:
+Built and deployed using only a phone:
 1. Code stored in this GitHub repository.
 2. Deployed for free on Streamlit Community Cloud (main file: `app.py`).
 3. Any change committed here updates the live app automatically.
-
-## Run locally
-```
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## Limitations
 The app only recognises skills from its built-in list and matches words, not meaning.
