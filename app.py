@@ -162,8 +162,7 @@ def page_home():
     for i, (title, text) in enumerate(features):
         with columns[i % 3]:
             st.markdown(rt.card(title, f'<p class="muted">{text}</p>'), unsafe_allow_html=True)
-                                    st.button("Open", key=f"open_{i}", on_click=go, args=(PAGES[[2, 3, 4, 5, 6, 8][i]],))
-
+                 st.button("Open", key=f"open_{i}", on_click=go, args=(PAGES[[2, 3, 4, 5, 6, 8][i]],))
 
 def page_dashboard():
     st.header("📊 Dashboard")
