@@ -361,8 +361,8 @@ def main():
     st.set_page_config(page_title="CareerPilot", page_icon="🎯", layout="wide")
     st.markdown(rt.CSS, unsafe_allow_html=True)
     init()
-    st.sidebar.title("🎯 CareerPilot")
-    st.sidebar.radio("Menu", PAGES, key="page")
+    st.title("🎯 CareerPilot")
+    st.selectbox("Menu", PAGES, key="page")
     routes = {"Home": page_home, "Dashboard": page_dashboard,
               "Resume Analyzer & Job Match": page_resume, "Jobs": page_jobs,
               "Mock Interviews": page_mock, "Interview Questions": page_questions,
