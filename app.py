@@ -78,7 +78,8 @@ QUESTIONS = [
      "Own the mistake, explain how you fixed it, and say what you changed to avoid it next time.",
      ["mistake", "fixed", "learn", "next time"]),
 ]
-
+from questions import MORE
+QUESTIONS += MORE
 
 # ---------------- helpers ----------------
 def init():
